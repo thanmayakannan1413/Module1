@@ -21,6 +21,8 @@ else:
 ~~~
 
 ## Output
+<img width="837" height="301" alt="Screenshot 2026-12-11 084150" src="https://github.com/user-attachments/assets/1c2a2069-e546-4ac2-a5f7-508a98e10fba" />
+
 
 ## Result
-Program executed successfully using if-else statement
+Program executed successfully using if-else statement with input 10 given by user, output="Even"
