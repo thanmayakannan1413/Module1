@@ -30,4 +30,4 @@ print("d:",d)
 <img width="817" height="272" alt="image" src="https://github.com/user-attachments/assets/71b9ef0c-71a9-4662-bb65-bbad3cc85886" />
 
 ## Result
-Program runned successfully.Boolean expressions are printed 
+Program executed successfully.Boolean expressions are printed 
